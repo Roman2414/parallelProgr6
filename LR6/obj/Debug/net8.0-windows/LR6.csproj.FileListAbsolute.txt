@@ -1,0 +1,32 @@
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\bin\Debug\net8.0-windows\LR6.exe
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\bin\Debug\net8.0-windows\LR6.deps.json
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\bin\Debug\net8.0-windows\LR6.runtimeconfig.json
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\bin\Debug\net8.0-windows\LR6.dll
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\bin\Debug\net8.0-windows\LR6.pdb
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.MainForm.resources
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.csproj.GenerateResource.cache
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.AssemblyInfoInputs.cache
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.AssemblyInfo.cs
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.csproj.CoreCompileInputs.cache
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.dll
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\refint\LR6.dll
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.pdb
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\LR6.genruntimeconfig.cache
+C:\Users\Do_Bronx1\Desktop\LR6\LR6\obj\Debug\net8.0-windows\ref\LR6.dll
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\bin\Debug\net8.0-windows\LR6.exe
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\bin\Debug\net8.0-windows\LR6.deps.json
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\bin\Debug\net8.0-windows\LR6.runtimeconfig.json
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\bin\Debug\net8.0-windows\LR6.dll
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\bin\Debug\net8.0-windows\LR6.pdb
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.MainForm.resources
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.csproj.GenerateResource.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.AssemblyInfoInputs.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.AssemblyInfo.cs
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.csproj.CoreCompileInputs.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.dll
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\refint\LR6.dll
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.pdb
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\LR6.genruntimeconfig.cache
+C:\Users\Do_Bronx1\Desktop\Параллельное программирование\ЛР6\LR6\LR6\obj\Debug\net8.0-windows\ref\LR6.dll
